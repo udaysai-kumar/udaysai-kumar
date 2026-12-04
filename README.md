@@ -1,8 +1,12 @@
 <h1 align="center">
   <a href="https://github.com/udaysai-kumar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Uday+Sai+Kumar;ServiceNow+Developer;Full+Stack+Developer;Software+Engineer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=2563EB&center=true&vCenter=true&repeat=false&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Uday+Sai+Kumar" alt="Uday Sai Kumar" />
   </a>
 </h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=ServiceNow+Developer;Full+Stack+Developer;Software+Engineer" alt="Job titles" />
+</p>
 
 <p align="center">
   <b>B.Tech '27 | Information Technology</b>
