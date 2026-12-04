@@ -20,7 +20,7 @@ B.Tech Information Technology student (CGPA 9.33, graduating 2027) with solid fu
 
 ---
 
-## About Me
+## Skills
 
 - ☁️ **ServiceNow:** Certified System Administrator (CSA) and Certified Application Developer (CAD), with hands-on work in ITSM, Flow Designer, UI Builder, Client Scripts, Business Rules and Scoped Applications
 - 💻 **Software Development:** Java, Python and JavaScript, with full stack experience in React.js, Node.js, Express.js, REST APIs, MySQL and MongoDB
